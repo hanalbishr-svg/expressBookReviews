@@ -1,0 +1,3 @@
+Command: curl -s http://localhost:5000/author/Chinua%20Achebe
+Output:
+{"booksbyauthor":[{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}]}
